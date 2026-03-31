@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RACHITH VASUMAN S | Geoinformatics Portfolio</title>
+    <!-- Tactical Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Anime.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <!-- Three.js & Globe.gl -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://unpkg.com/globe.gl"></script>
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body>
+    <!-- 3D Earth Background -->
+    <div id="globeViz" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1;"></div>
+
+    <!-- Anime.js Interactive Background Grid -->
+    <div class="grid-container" id="animeGrid"></div>
+
+    <!-- HUD Overlay Frame (Always visible edges) -->
+    <div class="hud-frame">
+        <div class="hud-corner top-left"></div>
+        <div class="hud-corner top-right"></div>
+        <div class="hud-corner bottom-left"></div>
+        <div class="hud-corner bottom-right"></div>
+
+        <div class="sys-status">GEO.SYS // ONLINE</div>
+        <div class="coordinates" id="cursorCoords">LAT:00.000 LNG:00.000</div>
+    </div>
+
+    <!-- Main Content Layer -->
+    <main class="content-layer">
+
+        <nav class="tactical-nav">
+            <div class="logo font-orbitron">
+                <i data-lucide="crosshair" class="color-primary"></i> <span class="tracking-widest">SAT-COM
+                    ORBITAL</span>
+            </div>
+            <div class="nav-links font-mono">
+                <a href="#uplink" class="active" data-text="[UPLINK]">[UPLINK]</a>
+                <a href="#intel" data-text="[INTEL]">[INTEL]</a>
+                <a href="#targets" data-text="[TARGETS]">[TARGETS]</a>
+                <a href="#logs" data-text="[LOGS]">[LOGS]</a>
+            </div>
+        </nav>
+
+        <section id="uplink" class="hero">
+            <div class="hero-inner">
+                <div class="badge font-mono anime-element">SECURE DOWNLINK ESTABLISHED</div>
+                <h1 id="conf-name-hero" class="font-orbitron glitch-text anime-element" data-text="LOADING...">LOADING...</h1>
+                <h2 id="conf-title-hero" class="font-mono subtitle anime-element">UPLINKING DATA...</h2>
+
+                <div class="terminal-box anime-element">
+                    <div class="terminal-header">
+                        <span>Terminal initialized // CONTACT_INFO</span>
+                        <div class="dots"><i></i><i></i><i></i></div>
+                    </div>
+                    <div class="terminal-body font-mono">
+                        <p>> Identifying target...</p>
+                        <p>> Email: <span id="conf-email" class="color-primary">...</span></p>
+                        <p>> Comm Link: <span id="conf-phone" class="color-primary">...</span></p>
+                        <p>> Status: <span id="conf-status">...</span></p>
+                        <p class="blink">> Waiting for command_</p>
+                    </div>
+                </div>
+
+                <div class="cta-row anime-element">
+                    <a href="#intel" class="cyber-btn"><span class="btn-text">ACCESS DOSSIER</span><span class="btn-glitch"></span></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="intel" class="panel-section">
+            <h2 class="panel-title font-orbitron color-primary"><i data-lucide="database"></i> CLASSIFIED INTEL (EDUCATION & SKILLS)</h2>
+            <div id="education-grid" class="data-grid font-mono">
+                <!-- Data populated dynamically via JS -->
+            </div>
+        </section>
+
+        <section id="targets" class="panel-section">
+            <h2 class="panel-title font-orbitron color-primary"><i data-lucide="crosshair"></i> IDENTIFIED TARGETS (RESEARCH PROJECTS)</h2>
+            <div id="projects-list" class="target-list font-mono">
+                <!-- Projects populated dynamically via JS -->
+            </div>
+        </section>
+
+        <section id="logs" class="panel-section">
+            <h2 class="panel-title font-orbitron color-primary"><i data-lucide="activity"></i> OPERATIONAL LOGS (EXPERIENCE & CONFERENCES)</h2>
+            <div id="experience-logs" class="logs-container font-mono">
+                <!-- Logs populated dynamically via JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <script src="src/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+{
+    "personal": {
+        "name": "RACHITH VASUMAN S",
+        "title": "M.TECH GEOINFORMATICS | IIT KANPUR",
+        "email": "rachithsuresh9@gmail.com",
+        "phone": "(+91) 7349322123",
+        "status": "Specializing in ML for Remote Sensing, GNSS-R, InSAR & SmallSat Dev."
+    },
+    "education": [
+        {
+            "institution": "IIT KANPUR",
+            "period": "2019-Present",
+            "degree": "Master of Technology, Geoinformatics",
+            "department": "Civil Engineering",
+            "gpa": "7.4/10.0",
+            "achievements": [
+                "Top 6% in GATE (Civil Engineering) among 100k+ candidates"
+            ]
+        },
+        {
+            "institution": "DSATM",
+            "period": "2018-2022",
+            "degree": "Bachelor of Technology, Civil Engineering",
+            "department": "",
+            "gpa": "7.8/10.0",
+            "achievements": [
+                "KSCST competitive research funding for eco-friendly modular housing"
+            ]
+        }
+    ],
+    "skills": {
+        "programming": [
+            "Python",
+            "C",
+            "C++",
+            "MATLAB",
+            "Javascript"
+        ],
+        "software": [
+            "QGIS",
+            "ArcGIS",
+            "GDAL",
+            "LaTeX"
+        ],
+        "ml_frameworks": [
+            "Tensorflow",
+            "PyTorch",
+            "Scikit-learn",
+            "Keras"
+        ]
+    },
+    "projects": [
+        {
+            "title": "DCNN for Water Mask Generation",
+            "period": "Spring 24 - Present",
+            "location": "IIT Kanpur",
+            "technologies": "Inception ResNetV2",
+            "description": "Designed a deep learning framework to classify CYGNSS Delay-Doppler Maps (DDMs), achieving 97.46% accuracy. Generated high-res surface water masks to detect inland water bodies missed by traditional methods.",
+            "icon": "satellite"
+        },
+        {
+            "title": "GNSS-R & Radar Altimetry Fusion",
+            "period": "Summer 25",
+            "location": "IIT Kanpur",
+            "technologies": "CYGNSS",
+            "description": "Integrated CYGNSS water extent with satellite radar altimetry-derived water levels to estimate inland surface water volume variations. Constructed Area-Elevation-Volume (AEV) relationships for reservoirs.",
+            "icon": "waves"
+        },
+        {
+            "title": "Eco-Friendly Modular Housing",
+            "period": "Spring 21 - Fall 22",
+            "location": "Dayananda Sagar University",
+            "technologies": "Coir fibers",
+            "description": "Developed prefabricated construction panels using coconut coir. Engineered for soundproofing, water resistance, and fire resistance, achieving 57.31% efficiency. Supported by KSCST funding.",
+            "icon": "home"
+        }
+    ],
+    "experience": [
+        {
+            "period": "SUMMER '25 - PRESENT",
+            "title": "Industrial Research Internship | Dakshin Foundation",
+            "subtitle": "Rice crop detection and mapping using InSAR and optical data",
+            "description": "Extracted and processed Sentinel-1 SAR and Sentinel-2 optical data. Developed a deep learning model to reconstruct cloud-obstructed optical imagery."
+        },
+        {
+            "period": "SUMMER '22",
+            "title": "Project Associate Engineer | Aura Engineers",
+            "subtitle": "",
+            "description": "Led a team of 20+, coordinating project planning and execution. Initiated client feedback loops to ensure timely solutions."
+        },
+        {
+            "period": "CONFERENCE: EGU 2025",
+            "title": "First Author Presentation",
+            "subtitle": "Estimation of weekly surface water volume using CYGNSS and radar altimetry.",
+            "description": ""
+        },
+        {
+            "period": "CONFERENCE: ESA IEEE 2025",
+            "title": "First Author Presentation",
+            "subtitle": "Classification of Delay Doppler Maps Using a Deep Convolution Neural Network for Water Mask Generation.",
+            "description": ""
+        }
+    ]
+}
